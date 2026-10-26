@@ -1,0 +1,50 @@
+/* 1. CSS VARIABLES */
+:root {
+    --primary-color: #008080;
+    --primar-dark: #005A5A;
+    --accent-color: #FF9800;
+    --secondary-color: #1A252C;
+    --bg_light: #F4F7F6;
+    --white: #FFFFFF;
+    --text_muted: #666666;
+    --border_color: #0E0E0E;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px   
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif; 
+    margin: 40px;
+    color: #333;
+}
+   
+h2 {
+   text-align: center;
+   color: #2e5a36;
+   margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #b0b0b0;
+    padding: 10px 15px;
+}
+
+th {
+    background-color: #3b6e50;
+    color: white;
+    text-align: center;
+}
+
+td {
+    text-align: center;
+}
+
+.total-label {
+    text-align: right;
+    font-weight: bold;
+}

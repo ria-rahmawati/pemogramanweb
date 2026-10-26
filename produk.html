@@ -4,43 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Bagian kepala halaman (Header & Navigasi) -->
     <header>
+        <div class="container">
         <h1>Poliban DigiCraft Studio</h1>
         <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
         <nav>
             <a href="biodata.html">Tentang Founder</a> |
-            <a href="produk.html"><b>Katalog Jasa & Paket Harga</b></a> |
+            <a href="produk.html" class="active" >Katalog Jasa & Paket Harga</a> |
             <a href="kontak.html">kontak & pemesanan</a> |
         </nav>
-        <hr>
+        </div> 
     </header>
-
-    <section>
-        <h2>Portofolio & karya Unggulan kami</h2>
+    
+        <main class="container">
+        <section class="section">
+            <h2 class="section-title">Portofolio & karya Unggulan kami</h2>
+            <p class="section-subtitle">Beberapa proyek digital yang telah kami selesaikan untuk klien UMKM Lokal </p>
 
         <!-- Menampilkan Gambar Mockup (Gunakan gambar yang ada di folder komputer anda)-->
         <p>
-            <img src="WhatsApp Image 2025-09-26 at 20.28.35_0ffc1947.jpg" alt="mockup desain linding page agensi" width=""250 height="150">
+            <img src="mockup.jpg" alt="mockup desain linding page agensi" width=""450 height="350">
             <br>
-            <em>Gambar 1:  </em>
+            <em>Gambar 1: </em>
         </p>
         <!--Menampilkan video Youtube Profile Agensi -->
         <p>
         <h3>Video Profile Bisnis Kami</h3>
-        <iframe widht="4500" height="215" src="iframe width="560" height="315" src="https://www.youtube.com/embed/ZjrSWXbPtEw?si=cCsgVvR1CXK5UZ8G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
-        </p>
+        <iframe width="450" height="255" src="https://www.youtube.com/embed/I_lWloX7lDM" title="Video Profile Bisnis Kami" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </section>
         <h2>paket layanan & harga jasa kreatif</h2>
-        <p>pilih paket layanan terbaik sesuai kebutuha bisnis digital anda</p>
+        <p>pilih paket layanan terbaik sesuai kebutuhan bisnis digital anda</p>
 
         <table border="1" cellpadding="8" cellspacing="0">
             <thead>
                 <tr bgcolor="#008080">
                     <!-- judul tabel menggunakan colspan agar memanjang di 4 kolom -->
-                     <th colspan="4"<>font color="white">daftar harga jasa digital</tr>font></th>
+                     <th colspan="4">daftar harga jasa digital</tr></th>
                 </tr>
                 <tr>
                     <th>kategori layanan</th>
@@ -75,6 +78,5 @@
                 </tr>
                 </tr>
             </tbody>
-            </table>
-                
+         </table>   
 </html>
