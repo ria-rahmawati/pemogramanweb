@@ -9,7 +9,8 @@
     --text_muted: #666666;
     --border_color: #0E0E0E;
     --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
-    --shadow-hover: 0 8px   
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15); 
+    --transition-fast: all 0.3s ease; 
 }
 
 /* 2.CSS RESET & GLOBAL STYLES */
@@ -22,8 +23,8 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-   color: #0E0E0E;
-    background-color: white;
+    color: var(--secondary-color);
+    background-color: var(--bg_light);
 }
 
 /* 3. LAYOUT CONTAINER */
@@ -38,6 +39,7 @@ body {
 header {
     background-color: var(--primary-color);
     color: var(--white);
+    padding: 25px 0;
     text-align: center;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
@@ -90,7 +92,7 @@ main {
 .section-subtitle {
     text-align: center;
     color: var(--text_muted);
-    font-size: 0,95rem;
+    font-size: 0.95rem;
     margin-bottom: 30px;
 }
 
@@ -122,7 +124,7 @@ main {
 }
 
 .card-img {
-    width: 100px;
+    width: 100%;
     height: 190px;
     object-fit: cover;
 }
@@ -174,7 +176,7 @@ main {
     font-size: 0.75rem;
     font-weight: bold;
     text-transform: uppercase;
-    background-color: #E0F2F1;
+    background-color: #e0f2f1;
     color: var(--primary-color);
     border-radius: 20px;
     margin-bottom: 12px;
@@ -197,16 +199,17 @@ main {
 .card-features li {
     font-size: 0.9rem;
     padding: 7px 0;
-    border-bottom: #444;
+    border-bottom: 1px dashed var(--border_color);
+    color: #444;
 }
 
 .card-features li::before {
-    content:"" ;
+    content:"✔️" ;
     color: var(--primary-color);
     font-weight: bold;
 }
 
-/* 10. BUTTONS */
+/* 10. BUTTON */
 .btn-primary {
     display: inline-block;
     background-color: var(--primary-color);
@@ -218,7 +221,7 @@ main {
     font-size: 0.9rem;
     text-align: center;
     margin-top: auto;
-    transition: var(--transition-fast)
+    transition: var(--transition-fast);
 }
 
 .btn-primary:hover {
@@ -227,10 +230,11 @@ main {
 
 .pricing-card.featured {
     border: 2px solid var(--primary-color);
-    box-shadow: 0 8px 20px rgba(0, 128, 128, 0.15);
+    transform: scale(1.03);
 }
+
 .pricing-card.featured:hover {
-    transform: translateY(-8px);
+    transform: scale(1.1) translateY(-8px);
 }
 
 .badge-featured {
@@ -248,21 +252,7 @@ footer {
     font-size: 0.85rem;
 }
 
-.inline-label input,
-.checkbox-item input {
-    margin-right: 6px;
-    cursor: pointer;
-}
-
-/* Wadah Google Maps Responsif */
-.map-container {
-    border-radius: 8px;
-    overflow: hidden;
-    margin-top: 8px;
-    box-shadow: 0 2px 6px rgb(0,0,0,0.15);
-}
-
-/* 1. WADAH DUA KOLOM (Layout Form & Info Studio)*/
+/* 1. WADAH DUA KOLOM (LAYOUT FORM & INFO STUDIO) */
 .contact-wrapper {
     display: flex;
     flex-wrap: wrap;
@@ -280,8 +270,7 @@ footer {
     border: 1px solid var(--border_color);
 }
 
-/* Penataan Fieldset & Legend */
-.Form-fieldset {
+.form-fieldset {
     border: 1px solid var(--border_color);
     border-radius: 8px;
     padding: 20px;
@@ -289,14 +278,14 @@ footer {
     background-color: #fafafa;
 }
 
-.Form-fieldset legend {
+.form-fieldset legend {
     font-weight: bold;
     color: var(--primary-color);
     padding: 0 10px;
     font-size: 1.05rem;
 }
 
-/* Grup Form & Label */
+/* GROUP FORM & LABEL */
 .form-group {
     margin-bottom: 18px;
 }
@@ -314,14 +303,14 @@ footer {
     font-weight: bold;
 }
 
-/* Penataan Input Teks, Select, Date, dan Textarea */
-.form-group input [type="text"],
-.form-group input [type="email"],
-.form-group input [type="tel"],
-.form-group input [type="date"],
+/* PENATAAN INPUT TEKS, SELECT, DATE, DAN TEXTAREA */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
 .form-group select,
 .form-group textarea {
-    width: 100px;
+    width: 100%;
     padding: 10px 14px;
     font-family: inherit;
     font-size: 0.95rem;
@@ -332,16 +321,16 @@ footer {
     transition: var(--transition-fast);
 }
 
-*/ Efek Highlight saat Input Diklik/Fokus */
+/* EFEK HIGHLIGHT SAAT INPUT DIKLIK/FOKUS */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(0, 128, 128, 128, 0 .15);
+    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0 .15);
 }
 
-/* Penataan Radio & Checkbox */
+/* PENATAAN RADIO BUTTON & CHECKBOX */
 .radio-group,
 .checkbox-group {
     margin-top: 8px;
@@ -369,7 +358,7 @@ footer {
     cursor: pointer;
 }
 
-/* Tombol Aksi (Kitim & Reset) */
+/* TOMBOL AKSI */
 .form-actions {
     display: flex;
     gap: 15px;
@@ -391,7 +380,7 @@ footer {
     background-color: #d0d0d0;
 }
 
-/* 3. KOLOM KANAN: KARTU INFORMASI STUDIO & PETA */
+/* 3. KOLOM KANAN : KARTU INFORMASI STUDIO & PETA */
 .contact-info-card {
     flex:1 1 320px;
     background-color: var(--primary-color);
@@ -408,11 +397,11 @@ footer {
     padding-bottom: 8px;
 }
 
-.info-info {
+.info-intro {
     font-size: 0.9rem;
     margin-bottom: 20px;
     opacity: 0.95;
-    list-style: 1.5;
+    line-height: 1.5;
 }
 
 .info-item {
@@ -426,17 +415,66 @@ footer {
 }
 
 .info-item p {
-    font-family: 0.9rem;
+    font-size: 0.9rem;
     margin: 0;
     opacity: 0.92;
     line-height: 1.5;
 }
 
-/* Wadah Google Maps */
+/* WADAH GOOGLE MAPS */
 .map-container {
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0.2);
-    line-height: 0; /* Menghilangkan gap bawah iframe */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    line-height: 0; /* MENGHILANGKAN GAP BAWAH IFRAME */
+}
+
+/* PENATAAN INPUT DINAMIS PADA HALAMAN KONTAK */
+.dynamic-input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.input-dynamic {
+    flex: 1px;
+    padding: 10px 14px;
+    border: 1px solid var(--border_color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* TOMBOL TAMBAH LINK */
+.btn-tambah {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px dashed #2e7d32;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.btn-tambah:hover {
+    background-color: #c8e6c9;
+}
+
+/* TOMBOL HAPUS BARIS */
+.btn-hapus {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-hapus:hover {
+    background-color: #ffcdd2;
 }

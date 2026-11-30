@@ -60,7 +60,7 @@
                         <li>Formulir Kontak Pemesanan</li>
                         <li>Integrasi Chat Whatsapp</li>
                     </ul>
-                    <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    <a class="btn-primary" onclick="pesanPaket('Landig Page Silver', 'Rp 1.500.000')">pesan paket</a>
                 </div>
             </article>
             <article class="card pricing-card featured">
@@ -73,7 +73,7 @@
                         <li>Optimalisasi SEO</li>
                         <li>Galeri Produk Dinamis</li>
                     </ul>
-                    <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    <a class="btn-primary" onclick="pesanPaket('Website Bisnis Gold', 'Rp 3.500.000')">pesan paket</a>
                 </div>
             </article>
             <article class="card pricing-card">
@@ -85,7 +85,7 @@
                         <li>12 Konten Feed</li>
                         <li>copywriting Dasar</li>
                     </ul>
-                    <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    <a class="btn-primary" onclick="pesanPaket('Sosmed Bronze', 'Rp 1.000.000')">pesan paket</a>
                 </div>
         </article>
         <article class="card pricing-card">
@@ -98,17 +98,47 @@
                         <li>Riset hastag & copywriting</li>
                         <li>Admin Kelola Sosmed</li>
                     </ul>
-                    <a href="kontak.html" class="btn-primary">Pesan Paket</a>
+                    <a class="btn-primary" onclick="pesanPaket('Sosmed Premium', 'Rp 2.500.000')">pesan paket</a>
                 </div>
         </article>
-     </div>
+     </div>   
+</section>
+<!-- 2. saksi kalkulator biaya sederhana dibawah katalog-->
+<section class="section" style="background:#fff; padding:25px; border-radius:10px; border:1px solid #e0e0e0; max-width:600px; margin:30px auto;">
+    <h3 style="text-align:center; margin-bottom:15px;">Simulasi Estimasi Biaya Layanan</h3>
+    
+    <div class="form-group">
+        <label for="pilihan-paket">Pilihan Paket Dasar:</label>
+        <select id="pilihan-paket">
+            <option value="">-- Pilih Paket Dasar --</option>
+            <option value="1500000">Landing Page Silver (Rp 1.500.000)</option>
+            <option value="3000000">Website Bisnis Gold (Rp 3.000.000)</option>
+            <option value="5000000">Paket Platinum Full (Rp 5.000.000)</option>
+        </select>
+    </div>
 
-    </section>
+    <div class="form-group">
+        <label for="layanan-tambahan">Kecepatan Pengerjaan / Add-Ons:</label>
+        <select id="layanan-tambahan">
+            <option value="0">Standar (Normal - Rp 0)</option>
+            <option value="500000">Optimasi SEO On-Page (+ Rp 500.000)</option>
+            <option value="750000">Pengerjaan Kilat Express (+ Rp 750.000)</option>
+        </select>
+    </div>
+
+    <button type="button" class="btn-primary" style="width:100%; cursor:pointer;" onclick="hitungEstimasi()">Hitung Total Estimasi</button>
+
+    <p style="margin-top:15px; text-align:center; font-size:1.1rem;">
+        Perkiraan Total: <strong id="hasil-estimasi">Rp 0</strong>
+    </p>
+</section>
         </main> 
         <footer>
             <div class="container">
                 <p>&copy; 2026 Poliban DigiCraft Studio - Hak Cipta Dilindungi Undang-Undang.</p>
             </div>
         </footer>
+        <script src="script.js"></script>
+</body>
 </body>
 </html>
